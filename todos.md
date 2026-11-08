@@ -1,0 +1,4 @@
+- Soundboard (mit lokalen Files und nutzt die lokalen zum abspielen dort wo sie liegen)
+- Sobald man im Soundboard ein Sound abspielt, wird die eigene Stimme gemutet 
+- Wenn man z.B. Musik abspielt sollte man gleichzeitig reden können als Feature
+- redesign UI/UX und gut nutzbar  wenn man ein VR Headset aufhat und das Menü mit VR Controllern bedienen möchte
